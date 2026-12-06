@@ -4,7 +4,7 @@
 🚀 Founder y desarrollador enfocado en la creación de ecosistemas tecnológicos, plataformas digitales y arquitecturas de software orientadas a impacto real, escalabilidad y automatización.  
 Construyo soluciones que integran backend moderno, APIs, cloud, inteligencia artificial y seguridad como base para productos digitales, fintech y sistemas empresariales.
 
-🎓 Software Development Student at Intituto Tecnológico de las Américas (ITLA)  
+🎓 Egresado de Desarrollo de Software · Instituto Tecnológico de las Américas (ITLA)  
 📊 Academic Performance: 4.0 GPA (Last Term: 3.9)
 
 ---
@@ -12,17 +12,20 @@ Construyo soluciones que integran backend moderno, APIs, cloud, inteligencia art
 ## Technology Ecosystem
 Estos repositorios representan las capas principales de mi ecosistema digital y mi visión como constructor de plataformas tecnológicas:
 
-- **CmLayer**  
-  Plataforma base para el desarrollo de soluciones en software, inteligencia artificial, automatización, ciberseguridad y productos cloud-native.
+- **[CmLayer](https://github.com/luiscdano/CmLayer)**  
+  División tecnológica (DevOps) de Grupo DiCed: desarrollo de soluciones en software, inteligencia artificial, automatización, ciberseguridad y productos cloud-native.
 
-- **GrupoDiCed**  
-  Ecosistema empresarial orientado a ingeniería digital, soluciones inteligentes y arquitectura de sistemas para proyectos tecnológicos reales.
+- **[GrupoDiCed](https://github.com/luiscdano/GrupoDiCed)**  
+  Empresa que fundé junto a mi socio Elvin R. Díaz: finanzas, bienes raíces, importación y tecnología bajo una misma marca.
 
-- **Proyectos-ITLA**  
+- **[CmLayerBank](https://github.com/luiscdano/CmLayerBank)**  
+  Neobanco conceptual: backend modular, frontend web, pruebas automatizadas, CI y despliegue con contenedores.
+
+- **[DevOps.E2](https://github.com/luiscdano/DevOps.E2)**  
+  Recorrido DevOps completo: Ansible, monitoreo, despliegue a producción y pipelines CI/CD documentados semana a semana.
+
+- **[Proyectos-ITLA](https://github.com/luiscdano/Proyectos-ITLA)**  
   Portafolio académico y técnico con aplicaciones funcionales, prácticas de arquitectura de software y demostraciones de patrones, APIs y desarrollo web.
-
-- **PersonalProjects**  
-  Laboratorio de innovación personal para experimentación en APIs, sistemas distribuidos, automatización, DevOps e integración de inteligencia artificial.
 
 ---
 
@@ -39,11 +42,9 @@ Mi enfoque como Founder & CTO se centra en diseñar y construir plataformas digi
 
 ---
 
-## Active Development
-- `LoggerMantenimientoApp` → Sistema de mantenimiento con arquitectura por capas y patrón Singleton  
-- `MascotasAPI` → API RESTful con frontend en JavaScript, documentación OpenAPI/Swagger y validación de servicios  
-- `ColeccionDePeliculas` → Plataforma ASP.NET + JS con CRUD, base de datos relacional y despliegue web  
-- `Total_Asignaciones` → Portafolio web de proyectos frontend/backend y prácticas académicas
+## Client Work
+- [`Dr.KatherineCPediatrics`](https://github.com/luiscdano/Dr.KatherineCPediatrics) → Sitio multipágina para consultorio pediátrico con reservas y backend de WhatsApp  
+- [`LaCasitaDeYeya`](https://github.com/luiscdano/LaCasitaDeYeya) → Sitio de restaurante con panel de reservas y backend serverless (Cloudflare Workers + D1)  
 
 ---
 
