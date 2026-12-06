@@ -24,9 +24,6 @@ Estos repositorios representan las capas principales de mi ecosistema digital y 
 - **[DevOps.E2](https://github.com/luiscdano/DevOps.E2)**  
   Recorrido DevOps completo: Ansible, monitoreo, despliegue a producción y pipelines CI/CD documentados semana a semana.
 
-- **[Proyectos-ITLA](https://github.com/luiscdano/Proyectos-ITLA)**  
-  Portafolio académico y técnico con aplicaciones funcionales, prácticas de arquitectura de software y demostraciones de patrones, APIs y desarrollo web.
-
 ---
 
 ## Vision & Technical Focus
