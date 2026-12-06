@@ -58,6 +58,8 @@ Me mantengo en formación continua sobre tecnologías emergentes, arquitectura d
 
 ## Professional Presence
 [![Behance](https://img.shields.io/badge/Behance-Portfolio-blue?logo=behance&logoColor=white)](https://www.behance.net/luiscdano)
+[![Instagram Grupo DiCed](https://img.shields.io/badge/@grupo__diced-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/grupo_diced/)
+[![Instagram CmLayer](https://img.shields.io/badge/@cmlayer-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/cmlayer/)
 
 ---
 
